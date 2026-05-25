@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Weatherly Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="weather-card">
+
+            <h1>Weatherly</h1>
+
+            <p id="greeting">
+                Welcome Back 👋
+            </p>
+
+            <div class="time-box">
+
+                <h2 id="time">00:00</h2>
+
+                <p id="date">
+                    Monday, Jan 1
+                </p>
+
+            </div>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Search city...">
+
+                <button onclick="getWeather()">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+            </div>
+
+            <div class="weather-content">
+
+                <img
+                    id="weatherIcon"
+                    src="https://openweathermap.org/img/wn/01d@2x.png">
+
+                <h2 id="temp">--°C</h2>
+
+                <h3 id="city">
+                    City Name
+                </h3>
+
+                <p id="condition">
+                    Weather Condition
+                </p>
+
+                <div class="weather-details">
+
+                    <div class="detail-card">
+
+                        <i class="fa-solid fa-water"></i>
+
+                        <h4 id="humidity">--%</h4>
+
+                        <span>Humidity</span>
+
+                    </div>
+
+                    <div class="detail-card">
+
+                        <i class="fa-solid fa-wind"></i>
+
+                        <h4 id="wind">-- km/h</h4>
+
+                        <span>Wind Speed</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
